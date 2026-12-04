@@ -18,7 +18,7 @@ def home():
         ("Before", "Frontend to full-stack", "Growing from responsive interfaces with React into backend development, databases and APIs."),
     ]
     return render_template("index.html", projects=projects, journey=journey,
-                          contact_email="hello@example.com",
+                          contact_email="enyosun@gmail.com",
                           current_year=datetime.now().year)
 
 if __name__ == "__main__":
