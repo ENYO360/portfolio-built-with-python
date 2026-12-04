@@ -856,6 +856,30 @@ a {
     }
 }
 
+@keyframes reveal-visual-tablet {
+    from {
+        opacity: 0;
+        transform: translateY(18px) scale(.85)
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(.85)
+    }
+}
+
+@keyframes reveal-visual-mobile {
+    from {
+        opacity: 0;
+        transform: translateY(18px) scale(.82)
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(.82)
+    }
+}
+
 @keyframes spin {
     to {
         transform: rotate(360deg)
@@ -875,6 +899,10 @@ a {
     .hero-visual {
         transform: scale(.85);
         margin-inline: -35px
+    }
+
+    .hero-visual.reveal {
+        animation-name: reveal-visual-tablet
     }
 
     .skill-grid {
@@ -994,17 +1022,26 @@ a {
         height: 390px;
         transform: scale(.82);
         transform-origin: center top;
-        margin: 28px -35px -55px
+        margin: 28px -20px -55px
+    }
+
+    .hero-visual.reveal {
+        animation-name: reveal-visual-mobile
+    }
+
+    .glow-one {
+        right: 0
     }
 
     .orbit-a {
         width: 350px;
-        height: 350px
+        height: 350px;
+        transform: none
     }
 
     .orbit-b {
-        width: 400px;
-        height: 260px
+        width: min(400px, 75vw);
+        height: min(260px, 50vw)
     }
 
     .portrait-card {
